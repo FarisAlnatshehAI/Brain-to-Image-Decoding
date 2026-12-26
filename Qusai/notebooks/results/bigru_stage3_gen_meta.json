@@ -1,0 +1,44 @@
+{
+  "model_family": "CNN_BiGRU_V2_2Seed",
+  "train_clip_mean_norm": 22.18581199645996,
+  "bigru_prior_sdxl_base": {
+    "dir": "/kaggle/working/gen_bigru_sdxl_base",
+    "zip": "/kaggle/working/gen_bigru_sdxl_base.zip",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "scheduler": "EulerDiscreteScheduler",
+    "blend_alpha": 0.2,
+    "gen_resolution": 1024,
+    "saved_resolution": 512,
+    "steps": 25,
+    "cfg": 5.5,
+    "ip_adapter_scale": 1.0,
+    "negative_prompt": "blurry, distorted, low quality, deformed, abstract pattern, collage, text, watermark",
+    "stats": {
+      "count": 200,
+      "size_mb": 76.05,
+      "min_std": 9.15,
+      "elapsed_sec": 3081.45,
+      "elapsed_min": 51.36
+    }
+  },
+  "unbiased_sample_indices": [
+    0,
+    15,
+    42,
+    73,
+    100,
+    128,
+    165,
+    199
+  ],
+  "top_hit_indices": [
+    1,
+    147,
+    162,
+    53,
+    124,
+    156,
+    37,
+    112
+  ]
+}

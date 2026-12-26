@@ -1,0 +1,64 @@
+{
+  "best_epoch": 120,
+  "best_cfg": 3.5,
+  "best_strategy": "top3_normpres",
+  "val_best_top1": 19.81818199157715,
+  "val_best_top5": 43.333333134651184,
+  "test_mean_norm": 22.043,
+  "test_summary": {
+    "Stage1_Raw (Norm=1.0)": {
+      "test_top1": 42.500001192092896,
+      "test_top5": 76.49999856948853,
+      "test_2way": 98.21859002113342,
+      "test_cos": 0.18405534327030182,
+      "test_mse": 0.47846612334251404,
+      "test_norm": 1.0,
+      "test_var_ratio": 0.003019327241854482
+    },
+    "Stage2_ResMLP_Baseline": {
+      "test_top1": 11.999999731779099,
+      "test_top5": 31.00000023841858,
+      "test_2way": 79.95226383209229,
+      "test_cos": 0.6337942481040955,
+      "test_mse": 0.293050616979599,
+      "test_norm": 16.454668045043945,
+      "test_var_ratio": 0.29023731752297177
+    },
+    "Stage2_Prior_Single (CFG=3.5)": {
+      "test_top1": 27.500000596046448,
+      "test_top5": 55.50000071525574,
+      "test_2way": 92.12562441825867,
+      "test_cos": 0.546237587928772,
+      "test_mse": 0.44121214747428894,
+      "test_norm": 22.498075485229492,
+      "test_var_ratio": 0.9608020433435466
+    },
+    "Stage2_Prior_BlindMean16 (CFG=3.5)": {
+      "test_top1": 31.49999976158142,
+      "test_top5": 59.50000286102295,
+      "test_2way": 92.62564182281494,
+      "test_cos": 0.5715703368186951,
+      "test_mse": 0.3977420926094055,
+      "test_norm": 21.485631942749023,
+      "test_var_ratio": 0.816500884606629
+    },
+    "Stage2_Prior_Top1Rerank (CFG=3.5)": {
+      "test_top1": 27.500000596046448,
+      "test_top5": 60.00000238418579,
+      "test_2way": 93.34924221038818,
+      "test_cos": 0.5360947251319885,
+      "test_mse": 0.440744549036026,
+      "test_norm": 21.970558166503906,
+      "test_var_ratio": 0.9662976170684148
+    },
+    "Stage2_Prior_WINNER (top3_normpres)": {
+      "test_top1": 31.999999284744263,
+      "test_top5": 56.99999928474426,
+      "test_2way": 93.67839097976685,
+      "test_cos": 0.5554312467575073,
+      "test_mse": 0.42346030473709106,
+      "test_norm": 22.042970657348633,
+      "test_var_ratio": 0.9219129872896875
+    }
+  }
+}
